@@ -64,15 +64,15 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clio is a cloud-based legal practice management platform used by law firms for matter management, contacts, calendaring, time and billing, trust accounting, document management, tasks, and client communications. The Clio Manage API is a REST/JSON API at app.clio.com/api/v4 that uses OAuth 2.0 (authorization code flow) for authentication and exposes the full data model behind Clio Manage, with regional endpoints for the U.S., Canada, EU/UK, and Australia. Webhooks deliver near real-time event notifications, and the Clio App Directory hosts certified third-party integrations.
+Clio is a cloud‑based legal practice management platform that helps law firms manage matters, contacts, calendaring, time‑tracking, billing, trust accounting, document management, tasks, and client communications. Its developer portal provides comprehensive REST/JSON APIs for Clio Manage, Clio Grow, Clio Accounting and the Clio Platform, all secured with OAuth 2.0 and supporting regional endpoints for the U.S., Canada, EU/UK, and Australia. The APIs include rich webhook notifications and an App Directory of certified third‑party integrations, enabling firms to extend functionality and automate workflows across the legal tech ecosystem.
 
-**Areas:** Billing · Calendaring · Document Management · Law Firms · Legal · Matter Management · Authentication · Practice Management · Time Tracking · Trust Accounting · Canada
+**Areas:** Billing · Calendaring · Document Management · Law Firms · Legal · Matter Management · OAuth · Practice Management · Time Tracking · Trust Accounting · Canada · Authentication
 
 ## Clio on APIs.io
 
 Everything profiled for Clio is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/clio/](https://apis.io/providers/clio/)** — or go straight to one of the APIs or properties below.
 
-### APIs (85)
+### APIs (96)
 
 - [Clio Webhooks](https://apis.io/apis/clio/webhooks/) — Clio Webhooks deliver near real-time notifications when matters, contacts, activities, tasks, calendar entries, bills, and other Clio resources are created,…
 - [Clio App Directory](https://apis.io/apis/clio/app-directory/) — The Clio App Directory is the integration marketplace for certified third-party apps that connect to Clio Manage. Apps listed in the directory are reviewed…
@@ -159,22 +159,64 @@ Everything profiled for Clio is published on APIs.io rather than in this reposit
 - [Clio Utbms Codes API](https://apis.io/apis/clio/clio-utbms-codes-api/) — [UTBMS codes](http://utbms.com/) standardize Time and Expense entries across the legal profession. Clio users can enter their Activities using UTBMS codes…
 - [Clio Utbms Sets API](https://apis.io/apis/clio/clio-utbms-sets-api/) — [UTBMS codes](https://docs.developers.clio.com/clio-manage/api-reference/#tag/Utbms-Codes) are divided into code sets. Each set includes Activities relevant…
 - [Clio Webhooks API](https://apis.io/apis/clio/clio-webhooks-api/) — Webhooks are a way of detecting events in Clio without the need for polling. A webhook can be subscribed to a number of `events` on a model. Some events…
+- [Clio Matter Protected Funds API](https://apis.io/apis/clio/clio-matter-protected-funds-api/) — The Matter Protected Funds API from Clio — 2 operation(s) for matter protected funds.
+- [Clio Matter Transfers API](https://apis.io/apis/clio/clio-matter-transfers-api/) — The Matter Transfers API from Clio — 2 operation(s) for matter transfers.
+- [Clio Rate Table Assignments API](https://apis.io/apis/clio/clio-rate-table-assignments-api/) — A rate table assignment links a Matter or Contact to a rate table category, so time logged against it is priced from that category's rates. This read-only…
+- [Clio Rate Table Categories API](https://apis.io/apis/clio/clio-rate-table-categories-api/) — A rate table category is a column in a rate table, such as a timekeeper level, holding the rates for the timekeepers assigned to it. These endpoints add a…
+- [Clio Rate Table Rates API](https://apis.io/apis/clio/clio-rate-table-rates-api/) — A rate is what a timekeeper bills for one rate table category, from a date. This endpoint sets a timekeeper's rate in a category from today or a future…
+- [Clio Rate Table Timekeepers API](https://apis.io/apis/clio/clio-rate-table-timekeepers-api/) — A timekeeper is a firm user who has rates on a rate table. These endpoints list the users on a rate table on a given date, add a user to a rate table, with…
+- [Clio Rate Tables API](https://apis.io/apis/clio/clio-rate-tables-api/) — Rate tables let firms manage billing rates across multiple categories (levels) of timekeepers. A rate table has a single currency and a set of categories,…
+- [Clio Safe Custody Packet Locations API](https://apis.io/apis/clio/clio-safe-custody-packet-locations-api/) — The Safe Custody Packet Locations API from Clio — 1 operation(s) for safe custody packet locations.
+- [Clio Safe Custody Packets API](https://apis.io/apis/clio/clio-safe-custody-packets-api/) — The Safe Custody Packets API from Clio — 2 operation(s) for safe custody packets.
+- [Clio Safe Custody Records API](https://apis.io/apis/clio/clio-safe-custody-records-api/) — The Safe Custody Records API from Clio — 3 operation(s) for safe custody records.
+- [Clio Fixed Fee Categories API](https://apis.io/apis/clio/clio-fixed-fee-categories-api/) — Fixed Fee Categories are custom templates for fixed fee Activities. Each Fixed Fee Category holds a name and a default amount, so a firm can bill the same…
 
 ### Published properties
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### GraphQL (1)
+#### AsyncAPI (1)
 
-GraphQL schemas.
+Event-driven and webhook contracts.
 
-- [Moved to /providers/clio/](https://apis.io/graphqls/clio/clio-graphql/)
+- [Clio Webhooks](https://apis.io/asyncapis/clio/clio-webhooks/)
 
 #### Agentic access (1)
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
 - [Clio Agentic Access](https://apis.io/agentic-access/clio/clio-agentic-access/)
+
+#### JSON Schema (120)
+
+The data models the API reads and writes.
+
+- [ActivityDescription_List](https://apis.io/schemas/clio/clio-activity-description-list/)
+- [ActivityDescription_Show](https://apis.io/schemas/clio/clio-activity-description-show/)
+- [Activity_List](https://apis.io/schemas/clio/clio-activity-list/)
+- [ActivityRate_List](https://apis.io/schemas/clio/clio-activity-rate-list/)
+- [ActivityRate_Show](https://apis.io/schemas/clio/clio-activity-rate-show/)
+- [Activity_Show](https://apis.io/schemas/clio/clio-activity-show/)
+- [Allocation_List](https://apis.io/schemas/clio/clio-allocation-list/)
+- [Allocation_Show](https://apis.io/schemas/clio/clio-allocation-show/)
+- [BankAccount_List](https://apis.io/schemas/clio/clio-bank-account-list/)
+- [BankAccount_Show](https://apis.io/schemas/clio/clio-bank-account-show/)
+- [BankTransaction_List](https://apis.io/schemas/clio/clio-bank-transaction-list/)
+- [BankTransaction_Show](https://apis.io/schemas/clio/clio-bank-transaction-show/)
+- [BankTransfer_Show](https://apis.io/schemas/clio/clio-bank-transfer-show/)
+- [Bill_List](https://apis.io/schemas/clio/clio-bill-list/)
+- [Bill_Show](https://apis.io/schemas/clio/clio-bill-show/)
+- [BillTheme_List](https://apis.io/schemas/clio/clio-bill-theme-list/)
+- [BillTheme_Show](https://apis.io/schemas/clio/clio-bill-theme-show/)
+- [BillableClient_List](https://apis.io/schemas/clio/clio-billable-client-list/)
+- [BillableMatter_List](https://apis.io/schemas/clio/clio-billable-matter-list/)
+- [BillableMatter_Show](https://apis.io/schemas/clio/clio-billable-matter-show/)
+- [BillingSetting_Show](https://apis.io/schemas/clio/clio-billing-setting-show/)
+- [CalendarEntryEventType](https://apis.io/schemas/clio/clio-calendar-entry-event-type/)
+- [CalendarEntry_List](https://apis.io/schemas/clio/clio-calendar-entry-list/)
+- [CalendarEntry_Show](https://apis.io/schemas/clio/clio-calendar-entry-show/)
+- [Calendar_List](https://apis.io/schemas/clio/clio-calendar-list/)
+- …and 95 more published on APIs.io
 
 #### JSON-LD (1)
 
@@ -213,6 +255,37 @@ Postman and Open Collection request collections.
 - [Clio API Documentation Activities Contacts API](https://apis.io/collections/clio/open-clio-contacts-api/)
 - …and 59 more published on APIs.io
 
+#### Overlays (131)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Clio Activities Api Certification Overlay](https://apis.io/overlays/clio/clio-activities-api-certification-overlay/)
+- [Clio Activities Api Phrasing Overlay](https://apis.io/overlays/clio/clio-activities-api-phrasing-overlay/)
+- [Clio Activity Descriptions Api Certification Overlay](https://apis.io/overlays/clio/clio-activity-descriptions-api-certification-overlay/)
+- [Clio Activity Descriptions Api Phrasing Overlay](https://apis.io/overlays/clio/clio-activity-descriptions-api-phrasing-overlay/)
+- [Clio Activity Rates Api Certification Overlay](https://apis.io/overlays/clio/clio-activity-rates-api-certification-overlay/)
+- [Clio Activity Rates Api Phrasing Overlay](https://apis.io/overlays/clio/clio-activity-rates-api-phrasing-overlay/)
+- [Clio Allocations Api Certification Overlay](https://apis.io/overlays/clio/clio-allocations-api-certification-overlay/)
+- [Clio Allocations Api Phrasing Overlay](https://apis.io/overlays/clio/clio-allocations-api-phrasing-overlay/)
+- [Clio Bank Accounts Api Certification Overlay](https://apis.io/overlays/clio/clio-bank-accounts-api-certification-overlay/)
+- [Clio Bank Accounts Api Phrasing Overlay](https://apis.io/overlays/clio/clio-bank-accounts-api-phrasing-overlay/)
+- [Clio Bank Transactions Api Certification Overlay](https://apis.io/overlays/clio/clio-bank-transactions-api-certification-overlay/)
+- [Clio Bank Transactions Api Phrasing Overlay](https://apis.io/overlays/clio/clio-bank-transactions-api-phrasing-overlay/)
+- [Clio Bank Transfers Api Phrasing Overlay](https://apis.io/overlays/clio/clio-bank-transfers-api-phrasing-overlay/)
+- [Clio Bill Themes Api Certification Overlay](https://apis.io/overlays/clio/clio-bill-themes-api-certification-overlay/)
+- [Clio Bill Themes Api Phrasing Overlay](https://apis.io/overlays/clio/clio-bill-themes-api-phrasing-overlay/)
+- [Clio Billable Clients Api Certification Overlay](https://apis.io/overlays/clio/clio-billable-clients-api-certification-overlay/)
+- [Clio Billable Clients Api Phrasing Overlay](https://apis.io/overlays/clio/clio-billable-clients-api-phrasing-overlay/)
+- [Clio Billable Matters Api Certification Overlay](https://apis.io/overlays/clio/clio-billable-matters-api-certification-overlay/)
+- [Clio Billable Matters Api Phrasing Overlay](https://apis.io/overlays/clio/clio-billable-matters-api-phrasing-overlay/)
+- [Clio Billing Settings Api Certification Overlay](https://apis.io/overlays/clio/clio-billing-settings-api-certification-overlay/)
+- [Clio Billing Settings Api Phrasing Overlay](https://apis.io/overlays/clio/clio-billing-settings-api-phrasing-overlay/)
+- [Clio Bills Api Certification Overlay](https://apis.io/overlays/clio/clio-bills-api-certification-overlay/)
+- [Clio Bills Api Phrasing Overlay](https://apis.io/overlays/clio/clio-bills-api-phrasing-overlay/)
+- [Clio Calendar Entries Api Certification Overlay](https://apis.io/overlays/clio/clio-calendar-entries-api-certification-overlay/)
+- [Clio Calendar Entries Api Phrasing Overlay](https://apis.io/overlays/clio/clio-calendar-entries-api-phrasing-overlay/)
+- …and 106 more published on APIs.io
+
 #### Governance rules (1)
 
 Spectral rulesets for the provider's contracts.
@@ -240,33 +313,41 @@ Published request limits.
 
 - [Clio Rate Limits](https://apis.io/rate-limits/clio/clio-rate-limits/)
 
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Clio Finops](https://apis.io/finops/clio/clio-finops/)
+
 ## Where to find this API
 
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.clio.com/)
 - [Documentation](https://docs.developers.clio.com/)
+- [Getting started](https://docs.developers.clio.com/category/getting-started/)
 - [Pricing](https://www.clio.com/pricing/)
 - [Support](https://support.clio.com/)
 - [Blog](https://www.clio.com/blog/)
+- [Compliance](https://trust.clio.com/)
 - [Terms of service](https://www.clio.com/terms/)
 - [Privacy policy](https://www.clio.com/privacy/)
 - [Status](https://status.clio.com/)
 
 ## API Evangelist rating
 
-**Kin Score 51.0** — developing · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 53.0** — developing · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 57.1 |
-| Contract quality | 54.4 |
+| Contract quality | 62.2 |
 | Contract governance | 13.6 |
-| Operational transparency | 52.6 |
+| Operational transparency | 47.6 |
 | Developer ergonomics | 40.5 |
-| Access clarity | 67.1 |
+| Access clarity | 70.2 |
 
-**Agent readiness 33.7** — agent-ready
+**Agent readiness 33.0** — agent-ready
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -291,6 +372,11 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | paginated |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
 **Regulatory alignment 31.4** — Horizontal (data, software, accessibility, platform)
 
