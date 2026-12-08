@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Clio is a cloud‑based legal practice management platform that helps law firms manage matters, contacts, calendaring, time‑tracking, billing, trust accounting, document management, tasks, and client communications. Its developer portal provides comprehensive REST/JSON APIs for Clio Manage, Clio Grow, Clio Accounting and the Clio Platform, all secured with OAuth 2.0 and supporting regional endpoints for the U.S., Canada, EU/UK, and Australia. The APIs include rich webhook notifications and an App Directory of certified third‑party integrations, enabling firms to extend functionality and automate workflows across the legal tech ecosystem.
+Clio is the Intelligent Legal Work Platform that connects the business and practice of law in one place, offering cloud‑based practice management, billing, trust accounting, document management, and AI‑driven tools to streamline intake, drafting, and decision‑making for law firms of all sizes. It serves over 400,000 legal professionals across 130 countries, providing integrations, secure data handling, and a 99.9% uptime guarantee.API is a REST/JSON API at app.clio.com/api/v4 that uses OAuth 2.0 (authorization code flow) for authentication and exposes the full data model behind Clio Manage, with regional endpoints for the U.S., Canada, EU/UK, and Australia. Webhooks deliver near real-time event notifications, and the Clio App Directory hosts certified third-party integrations.
 
 **Areas:** Billing · Calendaring · Document Management · Law Firms · Legal · Matter Management · OAuth · Practice Management · Time Tracking · Trust Accounting · Canada · Authentication
 
